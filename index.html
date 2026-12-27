@@ -3,270 +3,263 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Striekaná a fúkaná izolácia – Trebišov, celé Slovensko</title>
+<title>Striekaná a fúkaná izolácia – Trebišov, celé Slovensko | Dohodou</title>
+<meta name="description" content="Striekaná a fúkaná izolácia – profesionálny nástrek certifikovaným materiálom. Strecha, podkrovie, podlaha, základy, haly, drevostavby. Celé Slovensko, cena Dohodou.">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --sand:#f6eee2;--sand2:#efe2cf;--card:#fdf8f0;
-  --terra:#b8542f;--terra-d:#8f3f22;--ink:#2c2621;--muted:#6d6157;
-  --line:rgba(44,38,33,.16);--blue:#2f4a63;
-}
+:root{--sand:#f5ecdf;--sand-d:#ece0cd;--card:#fffaf2;--terra:#b34a29;--terra-d:#8f3819;--ink:#2a2622;--muted:#6d6357;--line:#dccbb4;--graph:#38434f}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-h1,h2,h3{font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-weight:700;line-height:1.14;margin:0}
-p{margin:0}
-.wrap{max-width:880px;margin:0 auto;padding:0 20px}
-
-/* ---------- HERO ---------- */
-.hero{position:relative;overflow:hidden;padding:30px 0 26px;border-bottom:1px solid var(--line);
-  background:radial-gradient(130% 100% at 100% 0,#f3ddc6 0%,rgba(243,221,198,0) 62%),linear-gradient(180deg,#fbf5ec,#f3e7d7)}
-.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background-image:linear-gradient(rgba(47,74,99,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(47,74,99,.07) 1px,transparent 1px);
-  background-size:32px 32px;
-  -webkit-mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.25) 70%,transparent 100%);
-  mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.25) 70%,transparent 100%)}
-.hero .wrap{position:relative;z-index:1}
-.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);font-weight:700}
-.kicker span{color:var(--muted);margin:0 4px}
-h1{font-size:clamp(2rem,9vw,3.3rem);margin:.35em 0 .3em;letter-spacing:-.01em}
-.lead{color:var(--muted);font-size:.98rem;max-width:44ch}
-.price{display:inline-flex;align-items:baseline;gap:.6rem;margin:18px 0 20px;padding:8px 16px;background:var(--card);
-  border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:3px}
-.price span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.price strong{font-family:"Playfair Display",Georgia,serif;font-size:1.45rem}
-.cta{display:grid;gap:12px}
-.btn{display:flex;align-items:center;justify-content:center;min-height:54px;padding:15px 18px;border-radius:4px;
-  text-decoration:none;font-weight:700;font-size:1rem;transition:transform .15s,box-shadow .15s}
-.btn-call{background:var(--terra);color:#fff8ef;box-shadow:0 3px 0 var(--terra-d)}
-.btn-call:active{transform:translateY(2px);box-shadow:0 1px 0 var(--terra-d)}
-.btn-wa{background:var(--card);color:var(--ink);border:1px solid rgba(44,38,33,.35)}
-
-/* ---------- STRIP ---------- */
-.strip{background:var(--sand2);border-bottom:1px solid var(--line)}
-.strip .wrap{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 20px;font-size:12.5px;letter-spacing:.06em;
-  text-transform:uppercase;color:#5c5148;font-weight:600}
-.strip span::before{content:"◆";color:var(--terra);margin-right:7px;font-size:9px;vertical-align:2px}
-
-/* ---------- SECTIONS ---------- */
-.sec{padding:46px 0}
-.num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--terra)}
-h2{font-size:clamp(1.55rem,6.5vw,2.2rem);margin:.3em 0 .9em}
-.grid{list-style:none;margin:0;padding:0;display:grid}
-.grid li{padding:18px 0;border-top:1px solid var(--line)}
-.grid .n{font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.15em;color:var(--terra)}
-.grid h3{font-size:1.18rem;margin:.15em 0 .3em}
-.grid p{color:var(--muted);font-size:.94rem}
-
-.why{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.why ol{list-style:none;margin:0;padding:0;display:grid;gap:20px}
-.why li{display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start}
-.why b{font-family:ui-monospace,monospace;font-size:12px;color:var(--terra);border:1px solid rgba(184,84,47,.4);
-  border-radius:50%;width:36px;height:36px;display:grid;place-items:center}
-.why h3{font-size:1.1rem;margin-bottom:.2em}
-.why p{color:var(--muted);font-size:.94rem}
-
-.faq details{border-top:1px solid var(--line);padding:16px 0}
-.faq details:last-of-type{border-bottom:1px solid var(--line)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:14px;
-  min-height:32px;font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.08rem}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--terra);font-size:1.35rem;line-height:1}
-.faq details[open] summary::after{content:"–"}
-.faq p{color:var(--muted);font-size:.95rem;margin-top:8px}
-
-/* ---------- ORDER ---------- */
-#order-box{padding:46px 0;background:linear-gradient(180deg,#f3e7d7,#f6eee2)}
-.panel{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--terra);border-radius:4px;padding:22px 20px}
-.field{margin-bottom:14px}
-label{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#5c5148;font-weight:700;margin-bottom:6px}
-input,textarea{width:100%;min-height:48px;padding:12px 14px;font:inherit;color:var(--ink);background:#fffdf9;
-  border:1px solid rgba(44,38,33,.28);border-radius:3px}
+body{margin:0;background:var(--sand);color:var(--ink);font:16px/1.65 "Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:700;line-height:1.12;margin:0}
+p{margin:0 0 12px}
+a{color:var(--terra)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.top{border-bottom:1px solid var(--line);background:var(--sand)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 22px}
+.brand{font-family:"Playfair Display",Georgia,serif;font-size:17px;letter-spacing:.01em}
+.brand i{color:var(--terra);font-style:normal}
+.top a.tel{font-weight:700;color:var(--graph);text-decoration:none;font-size:15px;white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:linear-gradient(165deg,#f9f2e7,#ecdfcb 78%);border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:46px 46px;opacity:.3;pointer-events:none}
+.hero .wrap{position:relative;padding:30px 22px 38px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:700;margin-bottom:12px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--terra)}
+h1{font-size:clamp(31px,8.4vw,56px);letter-spacing:-.01em}
+.lead{color:var(--muted);font-size:16px;margin-top:12px;max-width:36em}
+.price{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px 18px;margin:20px 0 0;box-shadow:0 14px 34px -26px #6b4a2f}
+.price .lbl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.price .val{font-family:"Playfair Display",Georgia,serif;font-size:34px;line-height:1;color:var(--terra-d);margin:4px 0 8px}
+.price .note{font-size:13px;color:var(--muted);margin:0}
+.btns{display:grid;gap:10px;margin-top:16px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 18px;border-radius:4px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;transition:background .18s,color .18s}
+.btn svg{flex:0 0 auto}
+.btn-call{background:var(--terra);color:#fff;box-shadow:0 14px 26px -18px var(--terra-d)}
+.btn-call:hover{background:var(--terra-d)}
+.btn-wa{background:#fff;color:var(--graph);border-color:var(--graph)}
+.btn-wa:hover{background:var(--graph);color:#fff}
+.sec{padding:52px 0;border-bottom:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.sec-num{font-family:"Courier New",monospace;font-size:12px;letter-spacing:.12em;color:var(--terra)}
+h2{font-size:clamp(24px,5.6vw,34px)}
+.sec-sub{color:var(--muted);font-size:15px;max-width:40em;margin-top:8px}
+.list{display:grid;gap:13px;margin-top:24px}
+.item{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--terra);border-radius:3px;padding:16px 18px}
+.item h3{font-size:19px;margin-bottom:4px}
+.item p{font-size:15px;color:var(--muted);margin:0}
+.reasons{display:grid;gap:26px;margin-top:28px;counter-reset:r}
+.reason{position:relative;padding-top:24px;border-top:1px solid var(--graph)}
+.reason::before{counter-increment:r;content:"0" counter(r);position:absolute;top:-9px;left:0;background:var(--sand);padding-right:10px;font-family:"Courier New",monospace;font-size:12px;letter-spacing:.14em;color:var(--terra)}
+.reason h3{font-size:19px;margin-bottom:6px}
+.reason p{font-size:15px;color:var(--muted);margin:0}
+.faq{margin-top:22px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:18px 36px 18px 0;position:relative;font-weight:700;font-size:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:2px;top:14px;font-size:24px;line-height:1;color:var(--terra);font-weight:400}
+details[open] summary::after{content:"–"}
+details p{margin:0;padding:0 0 18px;font-size:15px;color:var(--muted);max-width:44em}
+#order-box{background:var(--graph);color:#f1ebe1;padding:54px 0;border-bottom:1px solid #2b343d;position:relative;overflow:hidden}
+#order-box::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
+#order-box .wrap{position:relative}
+#order-box h2{color:#fff}
+#order-box .sec-num{color:#e8a07f}
+#order-box .sec-sub{color:#bdb3a5}
+form{display:grid;gap:14px;margin-top:24px;max-width:620px}
+.field{display:grid;gap:6px}
+.field label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#bdb3a5}
+input,textarea{width:100%;min-height:52px;padding:13px 15px;border:1px solid #5b6673;border-radius:3px;background:#2f3944;color:#fff;font:inherit}
+input:focus,textarea:focus{outline:none;border-color:#e8a07f}
 textarea{min-height:112px;resize:vertical}
-input:focus,textarea:focus{outline:2px solid rgba(184,84,47,.45);outline-offset:1px;border-color:var(--terra)}
-button.btn{width:100%;border:0;cursor:pointer;font-family:inherit;background:var(--terra);color:#fff8ef;box-shadow:0 3px 0 var(--terra-d)}
-button.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--terra-d)}
-.hint{font-size:12.5px;color:var(--muted);margin-top:10px}
-
-/* ---------- FOOTER ---------- */
-footer{padding:32px 0 42px;background:#2c2621;color:#e8ddcd}
-footer .wrap{display:grid;gap:12px;font-size:.92rem}
-footer strong{font-family:"Playfair Display",Georgia,serif;font-size:1.15rem;color:#fff8ef}
-footer a{color:#e8ddcd}
-.f-links{display:flex;flex-wrap:wrap;gap:10px}
-.f-links a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:1px solid rgba(232,221,205,.35);
-  border-radius:4px;text-decoration:none;font-weight:700}
-
-/* ---------- DESKTOP ---------- */
-@media(min-width:640px){
-  .cta{grid-template-columns:1fr 1fr}
-  .grid{grid-template-columns:1fr 1fr;column-gap:36px}
-  .why ol{grid-template-columns:1fr 1fr 1fr;gap:22px}
-  .why li{grid-template-columns:1fr;gap:10px}
-  .hero{padding:52px 0 44px}
-  .sec{padding:60px 0}
+.submit{min-height:56px;border:0;border-radius:4px;background:var(--terra);color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.submit:hover{background:#c85a34}
+.form-note{font-size:13px;color:#a9a094;margin:0}
+footer{background:var(--sand-d);padding:32px 0;font-size:14px;color:var(--muted)}
+.f-grid{display:grid;gap:16px}
+footer strong{display:block;font-family:"Playfair Display",Georgia,serif;font-size:17px;color:var(--ink);margin-bottom:4px}
+footer a{color:var(--terra);text-decoration:none;border-bottom:1px solid #c9b39a}
+footer a:hover{color:var(--terra-d)}
+@media(min-width:820px){
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:46px;align-items:center}
+.hero .wrap{padding:44px 22px 52px}
+.price{margin-top:0;padding:22px 24px}
+.price .val{font-size:42px}
+.list{grid-template-columns:1fr 1fr}
+.reasons{grid-template-columns:repeat(3,1fr);gap:30px}
+form{grid-template-columns:1fr 1fr}
+.field.full{grid-column:1 / -1}
+.submit{grid-column:1 / -1}
+.f-grid{grid-template-columns:1fr 1fr;align-items:start}
 }
 </style>
 <meta name="robots" content="noindex, nofollow">
 </head>
 <body>
 
-<header class="hero">
+<header class="top">
   <div class="wrap">
-    <p class="kicker">Trebišov<span>·</span>celé Slovensko</p>
-    <h1>Striekaná a fúkaná izolácia</h1>
-    <p class="lead">Zateplenie strechy, podkrovia, podlahy, základov, hál a drevostavieb. Certifikovaný materiál a profesionálny tím.</p>
-    <div class="price"><span>Cena</span><strong>Dohodou</strong></div>
-    <div class="cta">
-      <a class="btn btn-call" href="tel:+421910174217">Zavolať 0910 174 217</a>
-      <a class="btn btn-wa" href="https://wa.me/421910174217">Napísať na WhatsApp</a>
-    </div>
+    <div class="brand">Striekaná <i>izolácia</i> · Trebišov</div>
+    <a class="tel" href="tel:+421910174217">0910 174 217</a>
   </div>
 </header>
 
-<div class="strip">
-  <div class="wrap">
-    <span>Celé Slovensko</span>
-    <span>Doprava zdarma</span>
-    <span>Obhliadka zdarma</span>
-  </div>
-</div>
+<main>
 
-<section class="sec">
+<section class="hero">
   <div class="wrap">
-    <p class="num">01 / Ponuka</p>
-    <h2>Čo ponúkam</h2>
-    <ol class="grid">
-      <li>
-        <span class="n">01</span>
-        <h3>Striekaná izolácia</h3>
-        <p>Striekaná izolácia s certifikovaným materiálom, ktorú aplikuje profesionálny tím.</p>
-      </li>
-      <li>
-        <span class="n">02</span>
-        <h3>Fúkaná izolácia</h3>
-        <p>Fúkaná izolácia ako súčasť ponuky zateplenia striech a podkroví.</p>
-      </li>
-      <li>
-        <span class="n">03</span>
-        <h3>Strechy a podkrovia</h3>
-        <p>Zateplenie strechy a izolácia podkrovia rodinného domu.</p>
-      </li>
-      <li>
-        <span class="n">04</span>
-        <h3>Podlahy a základy</h3>
-        <p>Izolácia podlahy a izolácia základov.</p>
-      </li>
-      <li>
-        <span class="n">05</span>
-        <h3>Haly a drevostavby</h3>
-        <p>Izolácia plechovej haly a izolácia drevostavby.</p>
-      </li>
-      <li>
-        <span class="n">06</span>
-        <h3>Obhliadka a cenová ponuka</h3>
-        <p>Obhliadka, poradenstvo a cenová ponuka po celom Slovensku – nezáväzne a zdarma.</p>
-      </li>
-    </ol>
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Strecha · Podkrovie · Podlaha · Základy</div>
+        <h1>Striekaná a fúkaná izolácia</h1>
+        <p class="lead">Profesionálny nástrek certifikovaným materiálom. Pracujeme po celom Slovensku – Trebišov a okolie nevynímajúc.</p>
+      </div>
+      <div>
+        <div class="price">
+          <div class="lbl">Cena</div>
+          <div class="val">Dohodou</div>
+          <p class="note">Cenová ponuka, obhliadka a poradenstvo nezáväzne a zdarma.</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-call" href="tel:+421910174217">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+            Zavolať 0910 174 217
+          </a>
+          <a class="btn btn-wa" href="https://wa.me/421910174217" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7 1-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.2-.3 0-.4.1-.6l.4-.5.3-.4v-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4 5.3 5.3 0 0 0 2.4.5 2.7 2.7 0 0 0 1.8-.8 2.2 2.2 0 0 0 .5-1.6c-.1-.2-.2-.2-.4-.3Z"/></svg>
+            Napísať na WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="sec why">
+<section class="sec" id="co-ponukam">
   <div class="wrap">
-    <p class="num">02 / Dôvody</p>
-    <h2>Prečo si vybrať</h2>
-    <ol>
-      <li>
-        <b>01</b>
-        <div>
-          <h3>Certifikovaný materiál, profesionálny tím</h3>
-          <p>Pracujeme s certifikovaným materiálom a na aplikáciu nastupuje profesionálny tím.</p>
-        </div>
-      </li>
-      <li>
-        <b>02</b>
-        <div>
-          <h3>Obhliadka a poradenstvo zdarma</h3>
-          <p>Obhliadka, poradenstvo aj cenová ponuka sú nezáväzné a zdarma.</p>
-        </div>
-      </li>
-      <li>
-        <b>03</b>
-        <div>
-          <h3>Celé Slovensko, doprava zdarma</h3>
-          <p>Pracujeme po celom Slovensku a doprava je po celom Slovensku bezplatná.</p>
-        </div>
-      </li>
-    </ol>
+    <div class="sec-h"><span class="sec-num">01</span><h2>Čo ponúkam</h2></div>
+    <p class="sec-sub">Striekaná a fúkaná izolácia pre novostavby aj rekonštrukcie – od strechy až po základy.</p>
+    <div class="list">
+      <div class="item">
+        <h3>Striekaná a fúkaná izolácia</h3>
+        <p>Profesionálny nástrek certifikovaným materiálom.</p>
+      </div>
+      <div class="item">
+        <h3>Zateplenie strechy a podkrovia</h3>
+        <p>Izolácia šikmých striech a podkrovných priestorov rodinných domov.</p>
+      </div>
+      <div class="item">
+        <h3>Izolácia podlahy a základov</h3>
+        <p>Zateplenie spodných konštrukcií pri novostavbe aj rekonštrukcii.</p>
+      </div>
+      <div class="item">
+        <h3>Výrobné haly a drevostavby</h3>
+        <p>Izolácia plechových hál a drevostavieb striekanou izoláciou.</p>
+      </div>
+      <div class="item">
+        <h3>Celé Slovensko</h3>
+        <p>Zákazky realizujeme po celom Slovensku, vrátane Trebišova a okolia.</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="sec faq">
+<section class="sec" id="preco-si-vybrat">
   <div class="wrap">
-    <p class="num">03 / Otázky</p>
-    <h2>Časté otázky</h2>
-    <details>
-      <summary>Pracujete aj mimo Trebišova?</summary>
-      <p>Áno. Pracujeme po celom Slovensku a doprava po celom Slovensku je bezplatná.</p>
-    </details>
-    <details>
-      <summary>Čo všetko viete zaizolovať?</summary>
-      <p>Strechy, podkrovia, podlahy, základy, ploché strechy, plechové haly a drevostavby – striekanou aj fúkanou izoláciou.</p>
-    </details>
-    <details>
-      <summary>Čo stojí obhliadka a cenová ponuka?</summary>
-      <p>Nič. Obhliadka, poradenstvo aj cenová ponuka sú nezáväzné a zdarma, po celom Slovensku.</p>
-    </details>
+    <div class="sec-h"><span class="sec-num">02</span><h2>Prečo si vybrať</h2></div>
+    <div class="reasons">
+      <div class="reason">
+        <h3>Certifikovaný materiál</h3>
+        <p>Pracujeme s certifikovaným materiálom a s profesionálnym nástrekom.</p>
+      </div>
+      <div class="reason">
+        <h3>Obhliadka zdarma</h3>
+        <p>Cenová ponuka, obhliadka a poradenstvo sú nezáväzné a zdarma.</p>
+      </div>
+      <div class="reason">
+        <h3>Po celom Slovensku</h3>
+        <p>Za izoláciou nemusíte nikam cestovať – prídeme k vám.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-h"><span class="sec-num">03</span><h2>Časté otázky</h2></div>
+    <div class="faq">
+      <details>
+        <summary>Aké izolácie ponúkate?</summary>
+        <p>Striekanú a fúkanú izoláciu. Používame certifikovaný materiál a profesionálny nástrek.</p>
+      </details>
+      <details>
+        <summary>Ktoré časti stavby viete zaizolovať?</summary>
+        <p>Strechu, podkrovie, podlahu, základy, výrobné haly a drevostavby – v novostavbách aj pri rekonštrukciách.</p>
+      </details>
+      <details>
+        <summary>Čo stojí obhliadka a cenová ponuka?</summary>
+        <p>Cenová ponuka, obhliadka aj poradenstvo sú nezáväzné a zdarma, po celom Slovensku. Cena izolácie je Dohodou.</p>
+      </details>
+    </div>
   </div>
 </section>
 
 <section id="order-box">
   <div class="wrap">
-    <p class="num">04 / Objednávka</p>
-    <h2>Nezáväzná objednávka</h2>
-    <form class="panel" id="wa-form">
+    <div class="sec-h"><span class="sec-num">04</span><h2>Nezáväzná objednávka</h2></div>
+    <p class="sec-sub">Napíšte, čo potrebujete zaizolovať, a odošlite správu cez WhatsApp.</p>
+    <form id="orderForm">
       <div class="field">
-        <label for="f-name">Meno</label>
-        <input id="f-name" name="meno" type="text" placeholder="Vaše meno" required>
+        <label for="oName">Meno</label>
+        <input id="oName" name="meno" type="text" placeholder="Vaše meno" autocomplete="name" required>
       </div>
       <div class="field">
-        <label for="f-contact">Kontakt</label>
-        <input id="f-contact" name="kontakt" type="text" placeholder="Telefón alebo e-mail" required>
+        <label for="oContact">Kontakt</label>
+        <input id="oContact" name="kontakt" type="text" placeholder="Telefón alebo e-mail" autocomplete="tel" required>
       </div>
-      <div class="field">
-        <label for="f-popis">Popis zákazky</label>
-        <textarea id="f-popis" name="popis" placeholder="Napríklad: izolácia podkrovia, rodinný dom, cca 120 m²"></textarea>
+      <div class="field full">
+        <label for="oDesc">Popis zákazky</label>
+        <textarea id="oDesc" name="popis" placeholder="Napríklad: izolácia strechy a podkrovia rodinného domu, Trebišov"></textarea>
       </div>
-      <button class="btn" type="submit">Odoslať na WhatsApp</button>
-      <p class="hint">Formulár otvorí WhatsApp s pripravenou správou, ktorú môžete hneď odoslať.</p>
+      <button class="submit" type="submit">Odoslať cez WhatsApp</button>
+      <p class="form-note">Odoslaním sa otvorí WhatsApp s pripravenou správou. Nič sa neodosiela automaticky.</p>
     </form>
   </div>
 </section>
 
+</main>
+
 <footer>
   <div class="wrap">
-    <strong>Striekaná a fúkaná izolácia – Trebišov a celé Slovensko</strong>
-    <div class="f-links">
-      <a href="tel:+421910174217">Zavolať: 0910 174 217</a>
-      <a href="https://wa.me/421910174217">WhatsApp</a>
+    <div class="f-grid">
+      <div>
+        <strong>Striekaná a fúkaná izolácia</strong>
+        Trebišov · celé Slovensko<br>
+        Telefón: <a href="tel:+421910174217">0910 174 217</a><br>
+        WhatsApp: <a href="https://wa.me/421910174217" target="_blank" rel="noopener">napísať správu</a>
+      </div>
+      <div>
+        Cena: Dohodou. Cenová ponuka, obhliadka a poradenstvo nezáväzne a zdarma.
+        <br><br>
+        <a href="https://sluzby.bazos.sk/inzerat/198349420/izolacia-striekana-a-fukana-cele-slovensko-akcia-xl.php" target="_blank" rel="noopener">Povodny inzerat</a>
+      </div>
     </div>
-    <p><a href="https://sluzby.bazos.sk/inzerat/198349420/izolacia-striekana-a-fukana-cele-slovensko-akcia-xl.php">Povodny inzerat</a></p>
   </div>
 </footer>
 
 <script>
-document.getElementById('wa-form').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var meno = document.getElementById('f-name').value.trim();
-  var kontakt = document.getElementById('f-contact').value.trim();
-  var popis = document.getElementById('f-popis').value.trim();
-  var text = 'Dobrý deň, mám záujem o striekanú / fúkanú izoláciu.'
-    + '\nMeno: ' + meno
-    + '\nKontakt: ' + kontakt
-    + '\nPopis zákazky: ' + (popis || '–');
-  window.location.href = 'https://wa.me/421910174217?text=' + encodeURIComponent(text);
-});
+(function(){
+  var f = document.getElementById('orderForm');
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = document.getElementById('oName').value.trim();
+    var k = document.getElementById('oContact').value.trim();
+    var d = document.getElementById('oDesc').value.trim();
+    var text = 'Dobrý deň, mám záujem o striekanú / fúkanú izoláciu.'
+      + '\nMeno: ' + n
+      + '\nKontakt: ' + k
+      + '\nPopis zákazky: ' + (d || '-');
+    window.open('https://wa.me/421910174217?text=' + encodeURIComponent(text), '_blank');
+  });
+})();
 </script>
-
 </body>
 </html>
